@@ -54,8 +54,8 @@
 (define-constant max-consensus-votes u100)
 
 ;; Reputation adjustments
-(define-constant threat-confirmed-bonus u15)
-(define-constant false-report-penalty u3)
+(define-constant threat-confirmed-bonus 15)
+(define-constant false-report-penalty 3)
 (define-constant report-submission-reward u5)
 
 ;; GOVERNANCE STATE VARIABLES
